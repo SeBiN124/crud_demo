@@ -21,7 +21,7 @@ from django.conf.urls.static import static
 urlpatterns = [ 
     path('admin/', admin.site.urls), 
     
-    path( '', include('petapp.urls')), 
+    path('', include('petproject.petapp.urls')), 
 ] 
 if settings.DEBUG: 
     urlpatterns += static( 
